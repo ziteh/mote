@@ -55,3 +55,9 @@ tasks:
     cmds:
       - pnpm --dir web install
       - lefthook install
+
+  lint:workflows:
+    desc: Lint GitHub Actions workflows
+    aliases: [lint:ci]
+    cmds:
+      - zizmor --strict-collection --config .github/zizmor.yml .github/workflows

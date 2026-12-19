@@ -46,3 +46,17 @@ jobs:
       - run: cargo test --workspace
 
       - run: cargo build --release
+
+  workflow-lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - uses: zizmorcore/zizmor-action@v0.9.2
+        with:
+          version: '1.33.1'
+          inputs: .github/workflows
+          advanced-security: false
+          strict-collection: true
