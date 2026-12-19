@@ -1059,7 +1059,7 @@ dependencies = [
 
 [[package]]
 name = "mote-core"
-version = "0.4.0"
+version = "0.4.1"
 dependencies = [
  "anyhow",
  "blake3",
@@ -1078,7 +1078,7 @@ dependencies = [
 
 [[package]]
 name = "mote-server"
-version = "0.4.0"
+version = "0.4.1"
 dependencies = [
  "anyhow",
  "axum",
